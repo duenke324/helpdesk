@@ -131,7 +131,21 @@ scripts/
   dev-server.mjs        servidor local de desenvolvimento
   create-admin.mjs      cria o primeiro administrador
 vercel.json             configuração da Vercel (build, cabeçalhos de segurança)
+video/                  vídeo explicativo 3D (ver abaixo)
 ```
+
+## Vídeo explicativo
+
+A pasta `video/` gera um vídeo de ~1:47 min, em português de Portugal, com animações 3D (Three.js), narração e legendas, que explica a aplicação.
+
+```bash
+cd video
+npm install
+node capture.mjs   # (opcional) novas capturas da app publicada, com dados fictícios que são apagados no fim
+node render.mjs    # gera out/HelpDesk-explicacao.mp4
+```
+
+Requisitos: Windows com a voz **Microsoft Helia (pt-PT)** e o Google Chrome instalados.
 
 ## Como funcionam os pedidos
 
