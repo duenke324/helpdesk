@@ -9,3 +9,6 @@ public/vendor/
 supabase/.temp/
 supabase/.branches/
 .claude/
+
+.vercel
+.env*
