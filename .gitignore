@@ -13,3 +13,8 @@ supabase/.branches/
 .vercel
 .env*
 !.env.example
+
+# Vídeo: ficheiros gerados
+video/node_modules/
+video/build/
+video/out/

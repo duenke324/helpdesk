@@ -104,7 +104,7 @@ a { color: var(--primary); text-decoration: none; }
 .center { text-align: center; }
 
 input, select, textarea, button { font: inherit; color: inherit; }
-input:not([type=checkbox]):not([type=radio]):not([type=file]), select, textarea {
+input:where(:not([type=checkbox], [type=radio], [type=file])), select, textarea {
   width: 100%;
   padding: 9px 12px;
   border: 1px solid var(--border);
